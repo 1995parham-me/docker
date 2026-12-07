@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL maintainer="parham" \
   description="Cloud-native debugging and testing toolkit with database clients, network tools, and CLI utilities" \
